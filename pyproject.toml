@@ -7,7 +7,7 @@ name = "hermes-android-plugin"
 version = "0.5.4"
 description = "Hermes Android durable Android inbox platform plugin"
 requires-python = ">=3.11"
-dependencies = ["httpx>=0.28,<0.29", "PyJWT[crypto]>=2.13,<3"]
+dependencies = ["httpx>=0.28,<0.30", "PyJWT[crypto]>=2.13,<3"]
 
 [project.optional-dependencies]
 test = ["pytest>=8", "pytest-asyncio", "aiohttp"]
